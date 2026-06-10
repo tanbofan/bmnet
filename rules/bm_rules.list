@@ -1,26 +1,26 @@
-# ----- Stash/Surge 规则 (仅代理阻断域名 - 域名后缀/通配符) -----
-DOMAIN-SUFFIX,byteimg.com,LOCAL-SERVERS
-DOMAIN-SUFFIX,bytescm.com,LOCAL-SERVERS
-DOMAIN-SUFFIX,bytetos.com,LOCAL-SERVERS
-DOMAIN-SUFFIX,douyinstatic.com,LOCAL-SERVERS
-DOMAIN-SUFFIX,douyinvod.com,LOCAL-SERVERS
-DOMAIN-SUFFIX,ibytedapm.com,LOCAL-SERVERS
-DOMAIN-SUFFIX,iesdouyin.com,LOCAL-SERVERS
-DOMAIN-SUFFIX,pstatp.com,LOCAL-SERVERS
-DOMAIN-SUFFIX,zijieapi.com,LOCAL-SERVERS
+# ----- Shadowrocket 规则集 (仅代理阻断域名 - 域名后缀/通配符) -----
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,bytescm.com
+DOMAIN-SUFFIX,bytetos.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,ibytedapm.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,pstatp.com
+DOMAIN-SUFFIX,zijieapi.com
 
-# ----- Stash/Surge 规则 (仅代理阻断域名 - 精确域名) -----
-DOMAIN,byteimg.com,LOCAL-SERVERS
-DOMAIN,bytescm.com,LOCAL-SERVERS
-DOMAIN,bytetos.com,LOCAL-SERVERS
-DOMAIN,douyinstatic.com,LOCAL-SERVERS
-DOMAIN,ibytedapm.com,LOCAL-SERVERS
-DOMAIN,iesdouyin.com,LOCAL-SERVERS
-DOMAIN,lf-douyin-pc-web.douyinstatic.com,LOCAL-SERVERS
-DOMAIN,pstatp.com,LOCAL-SERVERS
-DOMAIN,v11-web-prime.douyinvod.com,LOCAL-SERVERS
-DOMAIN,v26-web-prime.douyinvod.com,LOCAL-SERVERS
-DOMAIN,v26-web.douyinvod.com,LOCAL-SERVERS
-DOMAIN,v3-web.douyinvod.com,LOCAL-SERVERS
-DOMAIN,v95-web-sz.douyinvod.com,LOCAL-SERVERS
-DOMAIN,zijieapi.com,LOCAL-SERVERS
+# ----- Shadowrocket 规则集 (仅代理阻断域名 - 精确域名) -----
+DOMAIN,byteimg.com
+DOMAIN,bytescm.com
+DOMAIN,bytetos.com
+DOMAIN,douyinstatic.com
+DOMAIN,ibytedapm.com
+DOMAIN,iesdouyin.com
+DOMAIN,lf-douyin-pc-web.douyinstatic.com
+DOMAIN,pstatp.com
+DOMAIN,v11-web-prime.douyinvod.com
+DOMAIN,v26-web-prime.douyinvod.com
+DOMAIN,v26-web.douyinvod.com
+DOMAIN,v3-web.douyinvod.com
+DOMAIN,v95-web-sz.douyinvod.com
+DOMAIN,zijieapi.com
