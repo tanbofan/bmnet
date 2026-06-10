@@ -1,0 +1,26 @@
+# ----- Stash/Surge 规则 (仅代理阻断域名 - 域名后缀/通配符) -----
+DOMAIN-SUFFIX,byteimg.com,LOCAL-SERVERS
+DOMAIN-SUFFIX,bytescm.com,LOCAL-SERVERS
+DOMAIN-SUFFIX,bytetos.com,LOCAL-SERVERS
+DOMAIN-SUFFIX,douyinstatic.com,LOCAL-SERVERS
+DOMAIN-SUFFIX,douyinvod.com,LOCAL-SERVERS
+DOMAIN-SUFFIX,ibytedapm.com,LOCAL-SERVERS
+DOMAIN-SUFFIX,iesdouyin.com,LOCAL-SERVERS
+DOMAIN-SUFFIX,pstatp.com,LOCAL-SERVERS
+DOMAIN-SUFFIX,zijieapi.com,LOCAL-SERVERS
+
+# ----- Stash/Surge 规则 (仅代理阻断域名 - 精确域名) -----
+DOMAIN,byteimg.com,LOCAL-SERVERS
+DOMAIN,bytescm.com,LOCAL-SERVERS
+DOMAIN,bytetos.com,LOCAL-SERVERS
+DOMAIN,douyinstatic.com,LOCAL-SERVERS
+DOMAIN,ibytedapm.com,LOCAL-SERVERS
+DOMAIN,iesdouyin.com,LOCAL-SERVERS
+DOMAIN,lf-douyin-pc-web.douyinstatic.com,LOCAL-SERVERS
+DOMAIN,pstatp.com,LOCAL-SERVERS
+DOMAIN,v11-web-prime.douyinvod.com,LOCAL-SERVERS
+DOMAIN,v26-web-prime.douyinvod.com,LOCAL-SERVERS
+DOMAIN,v26-web.douyinvod.com,LOCAL-SERVERS
+DOMAIN,v3-web.douyinvod.com,LOCAL-SERVERS
+DOMAIN,v95-web-sz.douyinvod.com,LOCAL-SERVERS
+DOMAIN,zijieapi.com,LOCAL-SERVERS
